@@ -29,16 +29,24 @@ Thanks to your controller, you can access the command and performs basic actions
 #### Using modes 
 
 To add a more complexe behavior on your player you can add a ```PlayerMode```
+ 
+To create your own player mode, extends the ```PlayerMode``` class and implement the abstract methods:
 
-TODO
+```typescript
+abstract onStateChanged(newState: PlayerState);
+    
+abstract onPlayProgress(time: number);
+```
 
 #### Adding new custom commands
 
 TODO 
 
-#### Listening to events 
+### Listening to player events 
 
 You can access player events by accessing the ```event``` property. 
+
+List of available events are [here](/Player-Event)
 
 ```typescript
 this._playerController.event.ready.subscribe(
