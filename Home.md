@@ -36,7 +36,17 @@ TODO
 
 TODO 
 
+#### Listening to events 
 
+You can access player events by accessing the ```event``` property. 
+
+```typescript
+this._playerController.event.ready.subscribe(
+    () => {
+        console.log('Player is now ready, have fun!');
+    }
+);
+```
 
 # How it works ?
 
